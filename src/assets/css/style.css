@@ -1,0 +1,92 @@
+:root {
+    --background-color: rgba(247, 155, 170, 0.277);
+    --footer-border-color: white;
+    --gamecircle-border-color: black;
+    --gameboard-background-color: pink;
+    --gameboard-border-color: white;
+    --player-player0: white;
+    --player-player1: rgb(248, 154, 169);
+    --player-player2: rgb(246, 50, 83);
+
+}
+
+body {
+    background-color: var(--background-color);
+}
+
+.header {
+    position: absolute;
+    padding: 10px;
+    font-size: 22px;
+    font-weight: bold;
+    -webkit-box-shadow: 3px 3px 3px 3px rgba(0, 0, 0, 0.3);
+    box-shadow: 3px 3px 3px 3px rgba(0, 0, 0, 0.3);
+    z-index: 1;
+    left: 50%;
+    top: 50px;
+    margin-left: -80px;
+}
+
+.footer {
+    position: absolute;
+    padding: 10px;
+    -webkit-box-shadow: 5px 5px 5px 3px rgba(0, 0, 0, 0.5);
+    box-shadow: 5px 5px 5px 3px rgba(0, 0, 0, 0.5);
+    z-index: 1;
+    left: 50%;
+    bottom: 90px;
+    margin-left: -80px;
+    display: grid;
+    
+}
+
+.footer button {
+    background: none;
+    cursor: pointer;
+    border: 3px solid var(--footer-background-color);
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.footer button:hover {
+    background-color: rgb(241, 191, 216);
+}
+
+
+.gameCircle {
+    width: 60px;
+    height: 60px;
+    margin: 10px;
+    border-radius: 50%;
+    border: 3px solid var(--gamecircle-border-color);
+}
+
+.gameBoard {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(4, 1fr);
+    padding: 20px;
+    width: 350px;
+    justify-self: center;
+    margin-top: 100px;
+    align-content: center;
+    top: 25%;
+    background-color: var(--gameboard-background-color);
+    border: 7px solid var(--gameboard-border-color);
+    border-radius: 20px;
+    -webkit-box-shadow: 7px 5px 15px 3px rgba(0, 0, 0, 0.9);
+    box-shadow: 7px 5px 15px 3px rgba(0, 0, 0, 0.9);
+}
+
+.player_0 {
+    background-color: var(--player-player0);
+}
+
+.player_1 {
+    background-color: var(--player-player1);
+
+}
+
+.player_2 {
+    background-color: var(--player-player2);
+}
